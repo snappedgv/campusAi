@@ -1,0 +1,1118 @@
+{
+  "version": "1.0-demo",
+  "description": "CampusNote AI demonstration knowledge base. Replace/extend with official college materials before production use.",
+  "subjects": [
+    {
+      "id": "ml",
+      "name": "Machine Learning",
+      "code": "23AD501",
+      "department": "AI & Data Science",
+      "semester": "5",
+      "units": [
+        [
+          "Unit 1",
+          "Introduction to Machine Learning",
+          "Machine learning is a field of artificial intelligence in which algorithms learn patterns from data and use those patterns to make predictions or decisions. The main learning settings are supervised learning, unsupervised learning, and reinforcement learning. A typical ML workflow is problem definition, data collection, preprocessing, exploratory analysis, feature engineering, model selection, training, validation, evaluation, deployment, and monitoring."
+        ],
+        [
+          "Unit 1",
+          "Types of Learning",
+          "Supervised learning learns a mapping from input features to labeled targets. Classification predicts discrete classes, while regression predicts continuous values. Unsupervised learning works without labeled targets and includes clustering and dimensionality reduction. Reinforcement learning learns a policy through interaction with an environment using rewards and penalties."
+        ],
+        [
+          "Unit 2",
+          "Linear Regression",
+          "Linear regression models a continuous target as a weighted combination of input features. In simple linear regression y = b0 + b1x. Parameters are commonly estimated by minimizing mean squared error. Important assumptions include a linear relationship, independent errors, constant error variance, and limited multicollinearity among predictors."
+        ],
+        [
+          "Unit 2",
+          "Logistic Regression",
+          "Logistic regression is a classification algorithm that estimates the probability of a class using the sigmoid function. For binary classification, p(y=1|x)=1/(1+e^-z), where z is a linear combination of features. A threshold such as 0.5 converts probability into a class label. Regularization can reduce overfitting."
+        ],
+        [
+          "Unit 3",
+          "Decision Trees",
+          "A decision tree recursively splits data using feature conditions. Classification trees commonly use Gini impurity or entropy/information gain, while regression trees use variance or squared error reduction. Trees are easy to interpret but can overfit, so depth limits, pruning, and minimum-sample constraints are useful."
+        ],
+        [
+          "Unit 3",
+          "Random Forest",
+          "Random forest is an ensemble of decision trees trained on bootstrap samples with random feature selection at each split. Classification commonly uses majority voting and regression uses averaging. Random forests reduce variance compared with a single tree and usually work well on mixed nonlinear data with little preprocessing."
+        ],
+        [
+          "Unit 4",
+          "Support Vector Machine",
+          "Support Vector Machine finds a decision boundary that maximizes the margin between classes. The support vectors are the training points closest to the boundary. Kernel functions allow nonlinear separation. Common kernels include linear, polynomial, and radial basis function. Feature scaling is important for SVM."
+        ],
+        [
+          "Unit 5",
+          "Model Evaluation",
+          "Classification can be evaluated using accuracy, precision, recall, F1-score, ROC-AUC, and a confusion matrix. Regression commonly uses MAE, MSE, RMSE, and R-squared. Cross-validation estimates generalization performance by repeatedly training and validating on different folds of the available data."
+        ]
+      ]
+    },
+    {
+      "id": "dev",
+      "name": "Data Exploration and Visualization",
+      "code": "23AD502",
+      "department": "AI & Data Science",
+      "semester": "5",
+      "units": [
+        [
+          "Unit 1",
+          "Data Exploration",
+          "Exploratory Data Analysis is the systematic inspection of a dataset before formal modelling. It includes checking data types, shape, missing values, duplicates, outliers, distributions, relationships, and class imbalance. EDA helps identify data quality issues and guides feature selection and modelling decisions."
+        ],
+        [
+          "Unit 1",
+          "Types of Data",
+          "Data may be quantitative or qualitative. Quantitative data can be discrete or continuous. Qualitative variables may be nominal or ordinal. Correctly identifying measurement type matters because operations such as averaging, ranking, or correlation are not appropriate for every variable."
+        ],
+        [
+          "Unit 2",
+          "Missing Values",
+          "Missing values may arise from unavailable measurements, data entry errors, or system failures. Common strategies are deletion, simple imputation using mean/median/mode, group-based imputation, and model-based imputation. The chosen method should consider the amount and mechanism of missingness and should avoid leaking information from validation data."
+        ],
+        [
+          "Unit 2",
+          "Outlier Detection",
+          "An outlier is an observation unusually far from the rest of a distribution. A common univariate method uses the interquartile range: values below Q1-1.5IQR or above Q3+1.5IQR are flagged. Z-scores can also identify extreme observations under suitable distributional assumptions. Outliers should be investigated before being removed."
+        ],
+        [
+          "Unit 3",
+          "Correlation",
+          "Correlation measures the strength and direction of association between variables. Pearson correlation is designed for linear association between quantitative variables, while Spearman correlation is rank-based and can be used for monotonic relationships. Correlation does not establish causation."
+        ],
+        [
+          "Unit 3",
+          "Histogram and Box Plot",
+          "A histogram displays the frequency or density of numeric observations across bins and helps reveal skewness, modality, and spread. A box plot summarizes a distribution using median, quartiles, and possible outliers. Histograms are useful for distribution shape; box plots are useful for compact comparisons across groups."
+        ],
+        [
+          "Unit 4",
+          "Scatter Plot",
+          "A scatter plot displays paired observations of two quantitative variables. It is useful for spotting linear or nonlinear trends, clusters, heteroscedasticity, and outliers. Adding a trend line can help summarize association but should not be interpreted as proof of causation."
+        ],
+        [
+          "Unit 5",
+          "Visualization Principles",
+          "Effective visualization begins with a clear analytical question. Bar charts suit categorical comparisons, line charts suit ordered or time data, histograms suit distributions, scatter plots suit relationships, and box plots suit distribution comparisons. Titles, axis labels, units, legends, and restrained use of color improve interpretation."
+        ]
+      ]
+    },
+    {
+      "id": "bda",
+      "name": "Big Data Analytics",
+      "code": "23AD503",
+      "department": "AI & Data Science",
+      "semester": "5",
+      "units": [
+        [
+          "Unit 1",
+          "Big Data Characteristics",
+          "Big data is commonly described through the five Vs: volume, velocity, variety, veracity, and value. Volume refers to scale, velocity to speed of generation and processing, variety to different data forms, veracity to reliability, and value to usefulness for decisions."
+        ],
+        [
+          "Unit 1",
+          "Hadoop Ecosystem",
+          "Apache Hadoop is a distributed data processing ecosystem. HDFS provides distributed storage using blocks and replication, while YARN manages cluster resources and scheduling. MapReduce is a batch processing model based on map and reduce phases. Hadoop is designed to process large datasets across clusters of commodity machines."
+        ],
+        [
+          "Unit 2",
+          "HDFS Architecture",
+          "HDFS follows a master-worker design. The NameNode stores filesystem metadata and manages the namespace, while DataNodes store actual blocks. A file is divided into blocks and replicated for fault tolerance. Clients obtain metadata from the NameNode and transfer file data directly to DataNodes."
+        ],
+        [
+          "Unit 2",
+          "MapReduce",
+          "MapReduce processes data using a map function that converts input records into intermediate key-value pairs, followed by shuffle and sort, then a reduce function that combines values for each key. The model supports data parallelism and can process large datasets across many machines."
+        ],
+        [
+          "Unit 3",
+          "Apache Spark",
+          "Apache Spark is a distributed computing engine designed for fast analytics, including iterative and interactive workloads. Spark supports RDDs, DataFrames, and SQL and provides libraries for machine learning and streaming. Its execution model uses a directed acyclic graph of transformations and actions."
+        ],
+        [
+          "Unit 3",
+          "RDD and DataFrame",
+          "An RDD is an immutable distributed collection that can be transformed and evaluated lazily. A DataFrame is a distributed table with named columns and schema information. DataFrames enable query optimization through Spark SQL and are usually preferred for structured analytics."
+        ],
+        [
+          "Unit 4",
+          "Streaming Analytics",
+          "Streaming analytics processes continuously arriving data rather than waiting for a complete batch. Typical applications include IoT monitoring, clickstream analysis, fraud detection, and alerting. Key concerns are latency, fault tolerance, event ordering, state management, and exactly-once or at-least-once delivery semantics."
+        ],
+        [
+          "Unit 5",
+          "Big Data Security",
+          "Big data platforms require authentication, authorization, encryption, auditing, and data governance. Access should follow least privilege. Sensitive data should be protected in transit and at rest. Governance also includes lineage, retention rules, quality controls, and policies for responsible use."
+        ]
+      ]
+    },
+    {
+      "id": "dbms",
+      "name": "Database Management Systems",
+      "code": "CS3492",
+      "department": "AI & Data Science",
+      "semester": "4",
+      "units": [
+        [
+          "Unit 1",
+          "DBMS and Data Models",
+          "A database management system is software that defines, creates, stores, retrieves, and controls access to data. The relational model represents data as relations or tables consisting of tuples and attributes. Keys, constraints, and relationships provide structure and integrity."
+        ],
+        [
+          "Unit 1",
+          "ER Model",
+          "The Entity-Relationship model represents entities, attributes, and relationships conceptually before implementation. Entities are objects of interest, attributes describe them, and relationships show associations. Cardinality indicates how many instances can participate, such as one-to-one, one-to-many, or many-to-many."
+        ],
+        [
+          "Unit 2",
+          "Relational Algebra",
+          "Relational algebra is a procedural query language for relational databases. Fundamental operations include selection, projection, union, set difference, Cartesian product, and rename. Join operations combine related tuples from two relations and are central to relational query processing."
+        ],
+        [
+          "Unit 2",
+          "Normalization",
+          "Normalization organizes relations to reduce redundancy and update anomalies. First Normal Form requires atomic values. Second Normal Form requires 1NF plus no partial dependency on part of a composite key. Third Normal Form requires 2NF plus no transitive dependency of non-key attributes on a key. BCNF strengthens the determinant condition."
+        ],
+        [
+          "Unit 3",
+          "Transactions and ACID",
+          "A transaction is a logical unit of database work. ACID stands for atomicity, consistency, isolation, and durability. Atomicity means all-or-nothing execution, consistency preserves constraints, isolation controls interaction among concurrent transactions, and durability preserves committed results."
+        ],
+        [
+          "Unit 3",
+          "Two Phase Locking",
+          "Two-Phase Locking uses a growing phase in which locks may be acquired and a shrinking phase in which locks are released. Strict 2PL keeps exclusive locks until commit or rollback, helping prevent cascading rollback and producing conflict-serializable schedules."
+        ],
+        [
+          "Unit 4",
+          "Indexing",
+          "An index is an auxiliary data structure that accelerates data retrieval at the cost of extra storage and update overhead. B+ trees support ordered access and range queries, while hash indexes are useful for equality lookups. Index choice depends on query patterns."
+        ],
+        [
+          "Unit 5",
+          "NoSQL Databases",
+          "NoSQL systems are designed for flexible schemas and distributed workloads. Common models include key-value, document, column-family, and graph databases. NoSQL systems often trade some traditional relational guarantees for scalability, availability, or flexible data representation."
+        ]
+      ]
+    },
+    {
+      "id": "daa",
+      "name": "Design and Analysis of Algorithms",
+      "code": "CS3401",
+      "department": "AI & Data Science",
+      "semester": "4",
+      "units": [
+        [
+          "Unit 1",
+          "Algorithm Complexity",
+          "Algorithm analysis studies time and space requirements as a function of input size. Big-O describes an asymptotic upper bound, Big-Omega a lower bound, and Big-Theta a tight asymptotic bound. Best, average, and worst-case analysis describe behavior under different inputs."
+        ],
+        [
+          "Unit 1",
+          "Divide and Conquer",
+          "Divide-and-conquer algorithms divide a problem into smaller subproblems, solve them recursively, and combine their results. Merge sort is a classic example. Recurrence relations are used to analyze time complexity, often with the Master Theorem for forms such as T(n)=aT(n/b)+f(n)."
+        ],
+        [
+          "Unit 2",
+          "Merge Sort",
+          "Merge sort divides the array into halves until subarrays of size one remain, then merges sorted halves. Its time complexity is O(n log n) in best, average, and worst cases. Standard merge sort uses O(n) auxiliary space and is stable when implemented carefully."
+        ],
+        [
+          "Unit 2",
+          "Quick Sort",
+          "Quick sort selects a pivot and partitions the array into elements smaller and larger than the pivot, then recursively sorts both partitions. Average time is O(n log n), while a poor pivot strategy can lead to O(n^2) worst-case time. Randomized or balanced pivot selection reduces the chance of worst-case behavior."
+        ],
+        [
+          "Unit 3",
+          "Greedy Method",
+          "A greedy algorithm makes the locally best feasible choice at each step. It works when a problem has the greedy-choice property and optimal substructure. Examples include fractional knapsack, activity selection, and minimum spanning tree algorithms such as Prim and Kruskal."
+        ],
+        [
+          "Unit 3",
+          "Dynamic Programming",
+          "Dynamic programming solves problems with overlapping subproblems and optimal substructure by storing results of smaller states. Top-down memoization uses recursion plus caching, while bottom-up tabulation fills a table iteratively. The 0/1 knapsack and matrix-chain multiplication are common examples."
+        ],
+        [
+          "Unit 4",
+          "Minimum Spanning Tree",
+          "A minimum spanning tree connects all vertices of a connected weighted undirected graph using V-1 edges with minimum total weight. Kruskal sorts edges and adds the smallest edge that does not create a cycle, often using disjoint-set union. Prim grows a tree from a starting vertex using the cheapest connecting edge."
+        ],
+        [
+          "Unit 5",
+          "Dijkstra Algorithm",
+          "Dijkstra finds shortest paths from a source to all vertices in a graph with non-negative edge weights. It repeatedly selects the unvisited vertex with minimum tentative distance and relaxes its outgoing edges. With a binary heap, a common implementation runs in O((V+E)logV)."
+        ]
+      ]
+    },
+    {
+      "id": "os",
+      "name": "Operating Systems",
+      "code": "CS3451",
+      "department": "AI & Data Science",
+      "semester": "4",
+      "units": [
+        [
+          "Unit 1",
+          "Operating System Functions",
+          "An operating system manages hardware resources and provides services to applications. Major responsibilities include process management, memory management, file management, I/O management, protection, and resource allocation. It provides abstractions such as processes, virtual memory, files, and system calls."
+        ],
+        [
+          "Unit 1",
+          "Process States",
+          "A process commonly moves among new, ready, running, waiting or blocked, and terminated states. The ready state contains processes waiting for CPU allocation. A running process may move to waiting when it requests I/O and returns to ready after the event completes."
+        ],
+        [
+          "Unit 2",
+          "CPU Scheduling",
+          "CPU scheduling selects a process from the ready queue. FCFS is simple but can suffer from the convoy effect. SJF minimizes average waiting time when burst lengths are known or estimated. Round Robin assigns a time quantum and is suitable for interactive systems. Priority scheduling selects according to priority and may require aging to reduce starvation."
+        ],
+        [
+          "Unit 2",
+          "Context Switching",
+          "A context switch saves the state of the current process and restores the state of another process so the CPU can switch execution. It enables multitasking but adds overhead because no user-level progress is made during the switch."
+        ],
+        [
+          "Unit 3",
+          "Deadlock",
+          "A deadlock occurs when a set of processes waits indefinitely for resources held by each other. The four Coffman conditions are mutual exclusion, hold and wait, no preemption, and circular wait. Deadlock handling can use prevention, avoidance, detection and recovery, or carefully designed resource policies."
+        ],
+        [
+          "Unit 3",
+          "Bankers Algorithm",
+          "Banker’s algorithm is a deadlock avoidance method that grants resource requests only if the resulting state remains safe. It uses the available vector, maximum demand, allocation, and remaining need. A safe sequence exists when all processes can finish in some order with the currently available resources plus resources released by completed processes."
+        ],
+        [
+          "Unit 4",
+          "Paging",
+          "Paging divides logical memory into fixed-size pages and physical memory into frames. A page table maps page numbers to frame numbers. Paging avoids external fragmentation and supports virtual memory, but address translation may require additional memory accesses unless mechanisms such as a TLB are used."
+        ],
+        [
+          "Unit 5",
+          "Page Replacement",
+          "When a required page is absent and memory is full, a page replacement algorithm selects a victim page. FIFO replaces the oldest page, LRU replaces the page least recently used, and Optimal replaces the page whose next use is farthest in the future. Optimal provides the theoretical minimum page-fault count but requires future knowledge."
+        ]
+      ]
+    }
+  ],
+  "entries": [
+    {
+      "id": "ml-1",
+      "subject_id": "ml",
+      "subject": "Machine Learning",
+      "code": "23AD501",
+      "unit": "Unit 1",
+      "topic": "Introduction to Machine Learning",
+      "document": "23AD501_Unit_1_Demo_Notes.txt",
+      "page": 1,
+      "text": "Machine learning is a field of artificial intelligence in which algorithms learn patterns from data and use those patterns to make predictions or decisions. The main learning settings are supervised learning, unsupervised learning, and reinforcement learning. A typical ML workflow is problem definition, data collection, preprocessing, exploratory analysis, feature engineering, model selection, training, validation, evaluation, deployment, and monitoring.",
+      "keywords": [
+        "Machine Learning",
+        "Unit 1",
+        "Introduction to Machine Learning",
+        "23AD501"
+      ]
+    },
+    {
+      "id": "ml-2",
+      "subject_id": "ml",
+      "subject": "Machine Learning",
+      "code": "23AD501",
+      "unit": "Unit 1",
+      "topic": "Types of Learning",
+      "document": "23AD501_Unit_1_Demo_Notes.txt",
+      "page": 2,
+      "text": "Supervised learning learns a mapping from input features to labeled targets. Classification predicts discrete classes, while regression predicts continuous values. Unsupervised learning works without labeled targets and includes clustering and dimensionality reduction. Reinforcement learning learns a policy through interaction with an environment using rewards and penalties.",
+      "keywords": [
+        "Machine Learning",
+        "Unit 1",
+        "Types of Learning",
+        "23AD501"
+      ]
+    },
+    {
+      "id": "ml-3",
+      "subject_id": "ml",
+      "subject": "Machine Learning",
+      "code": "23AD501",
+      "unit": "Unit 2",
+      "topic": "Linear Regression",
+      "document": "23AD501_Unit_2_Demo_Notes.txt",
+      "page": 3,
+      "text": "Linear regression models a continuous target as a weighted combination of input features. In simple linear regression y = b0 + b1x. Parameters are commonly estimated by minimizing mean squared error. Important assumptions include a linear relationship, independent errors, constant error variance, and limited multicollinearity among predictors.",
+      "keywords": [
+        "Machine Learning",
+        "Unit 2",
+        "Linear Regression",
+        "23AD501"
+      ]
+    },
+    {
+      "id": "ml-4",
+      "subject_id": "ml",
+      "subject": "Machine Learning",
+      "code": "23AD501",
+      "unit": "Unit 2",
+      "topic": "Logistic Regression",
+      "document": "23AD501_Unit_2_Demo_Notes.txt",
+      "page": 4,
+      "text": "Logistic regression is a classification algorithm that estimates the probability of a class using the sigmoid function. For binary classification, p(y=1|x)=1/(1+e^-z), where z is a linear combination of features. A threshold such as 0.5 converts probability into a class label. Regularization can reduce overfitting.",
+      "keywords": [
+        "Machine Learning",
+        "Unit 2",
+        "Logistic Regression",
+        "23AD501"
+      ]
+    },
+    {
+      "id": "ml-5",
+      "subject_id": "ml",
+      "subject": "Machine Learning",
+      "code": "23AD501",
+      "unit": "Unit 3",
+      "topic": "Decision Trees",
+      "document": "23AD501_Unit_3_Demo_Notes.txt",
+      "page": 5,
+      "text": "A decision tree recursively splits data using feature conditions. Classification trees commonly use Gini impurity or entropy/information gain, while regression trees use variance or squared error reduction. Trees are easy to interpret but can overfit, so depth limits, pruning, and minimum-sample constraints are useful.",
+      "keywords": [
+        "Machine Learning",
+        "Unit 3",
+        "Decision Trees",
+        "23AD501"
+      ]
+    },
+    {
+      "id": "ml-6",
+      "subject_id": "ml",
+      "subject": "Machine Learning",
+      "code": "23AD501",
+      "unit": "Unit 3",
+      "topic": "Random Forest",
+      "document": "23AD501_Unit_3_Demo_Notes.txt",
+      "page": 6,
+      "text": "Random forest is an ensemble of decision trees trained on bootstrap samples with random feature selection at each split. Classification commonly uses majority voting and regression uses averaging. Random forests reduce variance compared with a single tree and usually work well on mixed nonlinear data with little preprocessing.",
+      "keywords": [
+        "Machine Learning",
+        "Unit 3",
+        "Random Forest",
+        "23AD501"
+      ]
+    },
+    {
+      "id": "ml-7",
+      "subject_id": "ml",
+      "subject": "Machine Learning",
+      "code": "23AD501",
+      "unit": "Unit 4",
+      "topic": "Support Vector Machine",
+      "document": "23AD501_Unit_4_Demo_Notes.txt",
+      "page": 7,
+      "text": "Support Vector Machine finds a decision boundary that maximizes the margin between classes. The support vectors are the training points closest to the boundary. Kernel functions allow nonlinear separation. Common kernels include linear, polynomial, and radial basis function. Feature scaling is important for SVM.",
+      "keywords": [
+        "Machine Learning",
+        "Unit 4",
+        "Support Vector Machine",
+        "23AD501"
+      ]
+    },
+    {
+      "id": "ml-8",
+      "subject_id": "ml",
+      "subject": "Machine Learning",
+      "code": "23AD501",
+      "unit": "Unit 5",
+      "topic": "Model Evaluation",
+      "document": "23AD501_Unit_5_Demo_Notes.txt",
+      "page": 8,
+      "text": "Classification can be evaluated using accuracy, precision, recall, F1-score, ROC-AUC, and a confusion matrix. Regression commonly uses MAE, MSE, RMSE, and R-squared. Cross-validation estimates generalization performance by repeatedly training and validating on different folds of the available data.",
+      "keywords": [
+        "Machine Learning",
+        "Unit 5",
+        "Model Evaluation",
+        "23AD501"
+      ]
+    },
+    {
+      "id": "dev-1",
+      "subject_id": "dev",
+      "subject": "Data Exploration and Visualization",
+      "code": "23AD502",
+      "unit": "Unit 1",
+      "topic": "Data Exploration",
+      "document": "23AD502_Unit_1_Demo_Notes.txt",
+      "page": 1,
+      "text": "Exploratory Data Analysis is the systematic inspection of a dataset before formal modelling. It includes checking data types, shape, missing values, duplicates, outliers, distributions, relationships, and class imbalance. EDA helps identify data quality issues and guides feature selection and modelling decisions.",
+      "keywords": [
+        "Data Exploration and Visualization",
+        "Unit 1",
+        "Data Exploration",
+        "23AD502"
+      ]
+    },
+    {
+      "id": "dev-2",
+      "subject_id": "dev",
+      "subject": "Data Exploration and Visualization",
+      "code": "23AD502",
+      "unit": "Unit 1",
+      "topic": "Types of Data",
+      "document": "23AD502_Unit_1_Demo_Notes.txt",
+      "page": 2,
+      "text": "Data may be quantitative or qualitative. Quantitative data can be discrete or continuous. Qualitative variables may be nominal or ordinal. Correctly identifying measurement type matters because operations such as averaging, ranking, or correlation are not appropriate for every variable.",
+      "keywords": [
+        "Data Exploration and Visualization",
+        "Unit 1",
+        "Types of Data",
+        "23AD502"
+      ]
+    },
+    {
+      "id": "dev-3",
+      "subject_id": "dev",
+      "subject": "Data Exploration and Visualization",
+      "code": "23AD502",
+      "unit": "Unit 2",
+      "topic": "Missing Values",
+      "document": "23AD502_Unit_2_Demo_Notes.txt",
+      "page": 3,
+      "text": "Missing values may arise from unavailable measurements, data entry errors, or system failures. Common strategies are deletion, simple imputation using mean/median/mode, group-based imputation, and model-based imputation. The chosen method should consider the amount and mechanism of missingness and should avoid leaking information from validation data.",
+      "keywords": [
+        "Data Exploration and Visualization",
+        "Unit 2",
+        "Missing Values",
+        "23AD502"
+      ]
+    },
+    {
+      "id": "dev-4",
+      "subject_id": "dev",
+      "subject": "Data Exploration and Visualization",
+      "code": "23AD502",
+      "unit": "Unit 2",
+      "topic": "Outlier Detection",
+      "document": "23AD502_Unit_2_Demo_Notes.txt",
+      "page": 4,
+      "text": "An outlier is an observation unusually far from the rest of a distribution. A common univariate method uses the interquartile range: values below Q1-1.5IQR or above Q3+1.5IQR are flagged. Z-scores can also identify extreme observations under suitable distributional assumptions. Outliers should be investigated before being removed.",
+      "keywords": [
+        "Data Exploration and Visualization",
+        "Unit 2",
+        "Outlier Detection",
+        "23AD502"
+      ]
+    },
+    {
+      "id": "dev-5",
+      "subject_id": "dev",
+      "subject": "Data Exploration and Visualization",
+      "code": "23AD502",
+      "unit": "Unit 3",
+      "topic": "Correlation",
+      "document": "23AD502_Unit_3_Demo_Notes.txt",
+      "page": 5,
+      "text": "Correlation measures the strength and direction of association between variables. Pearson correlation is designed for linear association between quantitative variables, while Spearman correlation is rank-based and can be used for monotonic relationships. Correlation does not establish causation.",
+      "keywords": [
+        "Data Exploration and Visualization",
+        "Unit 3",
+        "Correlation",
+        "23AD502"
+      ]
+    },
+    {
+      "id": "dev-6",
+      "subject_id": "dev",
+      "subject": "Data Exploration and Visualization",
+      "code": "23AD502",
+      "unit": "Unit 3",
+      "topic": "Histogram and Box Plot",
+      "document": "23AD502_Unit_3_Demo_Notes.txt",
+      "page": 6,
+      "text": "A histogram displays the frequency or density of numeric observations across bins and helps reveal skewness, modality, and spread. A box plot summarizes a distribution using median, quartiles, and possible outliers. Histograms are useful for distribution shape; box plots are useful for compact comparisons across groups.",
+      "keywords": [
+        "Data Exploration and Visualization",
+        "Unit 3",
+        "Histogram and Box Plot",
+        "23AD502"
+      ]
+    },
+    {
+      "id": "dev-7",
+      "subject_id": "dev",
+      "subject": "Data Exploration and Visualization",
+      "code": "23AD502",
+      "unit": "Unit 4",
+      "topic": "Scatter Plot",
+      "document": "23AD502_Unit_4_Demo_Notes.txt",
+      "page": 7,
+      "text": "A scatter plot displays paired observations of two quantitative variables. It is useful for spotting linear or nonlinear trends, clusters, heteroscedasticity, and outliers. Adding a trend line can help summarize association but should not be interpreted as proof of causation.",
+      "keywords": [
+        "Data Exploration and Visualization",
+        "Unit 4",
+        "Scatter Plot",
+        "23AD502"
+      ]
+    },
+    {
+      "id": "dev-8",
+      "subject_id": "dev",
+      "subject": "Data Exploration and Visualization",
+      "code": "23AD502",
+      "unit": "Unit 5",
+      "topic": "Visualization Principles",
+      "document": "23AD502_Unit_5_Demo_Notes.txt",
+      "page": 8,
+      "text": "Effective visualization begins with a clear analytical question. Bar charts suit categorical comparisons, line charts suit ordered or time data, histograms suit distributions, scatter plots suit relationships, and box plots suit distribution comparisons. Titles, axis labels, units, legends, and restrained use of color improve interpretation.",
+      "keywords": [
+        "Data Exploration and Visualization",
+        "Unit 5",
+        "Visualization Principles",
+        "23AD502"
+      ]
+    },
+    {
+      "id": "bda-1",
+      "subject_id": "bda",
+      "subject": "Big Data Analytics",
+      "code": "23AD503",
+      "unit": "Unit 1",
+      "topic": "Big Data Characteristics",
+      "document": "23AD503_Unit_1_Demo_Notes.txt",
+      "page": 1,
+      "text": "Big data is commonly described through the five Vs: volume, velocity, variety, veracity, and value. Volume refers to scale, velocity to speed of generation and processing, variety to different data forms, veracity to reliability, and value to usefulness for decisions.",
+      "keywords": [
+        "Big Data Analytics",
+        "Unit 1",
+        "Big Data Characteristics",
+        "23AD503"
+      ]
+    },
+    {
+      "id": "bda-2",
+      "subject_id": "bda",
+      "subject": "Big Data Analytics",
+      "code": "23AD503",
+      "unit": "Unit 1",
+      "topic": "Hadoop Ecosystem",
+      "document": "23AD503_Unit_1_Demo_Notes.txt",
+      "page": 2,
+      "text": "Apache Hadoop is a distributed data processing ecosystem. HDFS provides distributed storage using blocks and replication, while YARN manages cluster resources and scheduling. MapReduce is a batch processing model based on map and reduce phases. Hadoop is designed to process large datasets across clusters of commodity machines.",
+      "keywords": [
+        "Big Data Analytics",
+        "Unit 1",
+        "Hadoop Ecosystem",
+        "23AD503"
+      ]
+    },
+    {
+      "id": "bda-3",
+      "subject_id": "bda",
+      "subject": "Big Data Analytics",
+      "code": "23AD503",
+      "unit": "Unit 2",
+      "topic": "HDFS Architecture",
+      "document": "23AD503_Unit_2_Demo_Notes.txt",
+      "page": 3,
+      "text": "HDFS follows a master-worker design. The NameNode stores filesystem metadata and manages the namespace, while DataNodes store actual blocks. A file is divided into blocks and replicated for fault tolerance. Clients obtain metadata from the NameNode and transfer file data directly to DataNodes.",
+      "keywords": [
+        "Big Data Analytics",
+        "Unit 2",
+        "HDFS Architecture",
+        "23AD503"
+      ]
+    },
+    {
+      "id": "bda-4",
+      "subject_id": "bda",
+      "subject": "Big Data Analytics",
+      "code": "23AD503",
+      "unit": "Unit 2",
+      "topic": "MapReduce",
+      "document": "23AD503_Unit_2_Demo_Notes.txt",
+      "page": 4,
+      "text": "MapReduce processes data using a map function that converts input records into intermediate key-value pairs, followed by shuffle and sort, then a reduce function that combines values for each key. The model supports data parallelism and can process large datasets across many machines.",
+      "keywords": [
+        "Big Data Analytics",
+        "Unit 2",
+        "MapReduce",
+        "23AD503"
+      ]
+    },
+    {
+      "id": "bda-5",
+      "subject_id": "bda",
+      "subject": "Big Data Analytics",
+      "code": "23AD503",
+      "unit": "Unit 3",
+      "topic": "Apache Spark",
+      "document": "23AD503_Unit_3_Demo_Notes.txt",
+      "page": 5,
+      "text": "Apache Spark is a distributed computing engine designed for fast analytics, including iterative and interactive workloads. Spark supports RDDs, DataFrames, and SQL and provides libraries for machine learning and streaming. Its execution model uses a directed acyclic graph of transformations and actions.",
+      "keywords": [
+        "Big Data Analytics",
+        "Unit 3",
+        "Apache Spark",
+        "23AD503"
+      ]
+    },
+    {
+      "id": "bda-6",
+      "subject_id": "bda",
+      "subject": "Big Data Analytics",
+      "code": "23AD503",
+      "unit": "Unit 3",
+      "topic": "RDD and DataFrame",
+      "document": "23AD503_Unit_3_Demo_Notes.txt",
+      "page": 6,
+      "text": "An RDD is an immutable distributed collection that can be transformed and evaluated lazily. A DataFrame is a distributed table with named columns and schema information. DataFrames enable query optimization through Spark SQL and are usually preferred for structured analytics.",
+      "keywords": [
+        "Big Data Analytics",
+        "Unit 3",
+        "RDD and DataFrame",
+        "23AD503"
+      ]
+    },
+    {
+      "id": "bda-7",
+      "subject_id": "bda",
+      "subject": "Big Data Analytics",
+      "code": "23AD503",
+      "unit": "Unit 4",
+      "topic": "Streaming Analytics",
+      "document": "23AD503_Unit_4_Demo_Notes.txt",
+      "page": 7,
+      "text": "Streaming analytics processes continuously arriving data rather than waiting for a complete batch. Typical applications include IoT monitoring, clickstream analysis, fraud detection, and alerting. Key concerns are latency, fault tolerance, event ordering, state management, and exactly-once or at-least-once delivery semantics.",
+      "keywords": [
+        "Big Data Analytics",
+        "Unit 4",
+        "Streaming Analytics",
+        "23AD503"
+      ]
+    },
+    {
+      "id": "bda-8",
+      "subject_id": "bda",
+      "subject": "Big Data Analytics",
+      "code": "23AD503",
+      "unit": "Unit 5",
+      "topic": "Big Data Security",
+      "document": "23AD503_Unit_5_Demo_Notes.txt",
+      "page": 8,
+      "text": "Big data platforms require authentication, authorization, encryption, auditing, and data governance. Access should follow least privilege. Sensitive data should be protected in transit and at rest. Governance also includes lineage, retention rules, quality controls, and policies for responsible use.",
+      "keywords": [
+        "Big Data Analytics",
+        "Unit 5",
+        "Big Data Security",
+        "23AD503"
+      ]
+    },
+    {
+      "id": "dbms-1",
+      "subject_id": "dbms",
+      "subject": "Database Management Systems",
+      "code": "CS3492",
+      "unit": "Unit 1",
+      "topic": "DBMS and Data Models",
+      "document": "CS3492_Unit_1_Demo_Notes.txt",
+      "page": 1,
+      "text": "A database management system is software that defines, creates, stores, retrieves, and controls access to data. The relational model represents data as relations or tables consisting of tuples and attributes. Keys, constraints, and relationships provide structure and integrity.",
+      "keywords": [
+        "Database Management Systems",
+        "Unit 1",
+        "DBMS and Data Models",
+        "CS3492"
+      ]
+    },
+    {
+      "id": "dbms-2",
+      "subject_id": "dbms",
+      "subject": "Database Management Systems",
+      "code": "CS3492",
+      "unit": "Unit 1",
+      "topic": "ER Model",
+      "document": "CS3492_Unit_1_Demo_Notes.txt",
+      "page": 2,
+      "text": "The Entity-Relationship model represents entities, attributes, and relationships conceptually before implementation. Entities are objects of interest, attributes describe them, and relationships show associations. Cardinality indicates how many instances can participate, such as one-to-one, one-to-many, or many-to-many.",
+      "keywords": [
+        "Database Management Systems",
+        "Unit 1",
+        "ER Model",
+        "CS3492"
+      ]
+    },
+    {
+      "id": "dbms-3",
+      "subject_id": "dbms",
+      "subject": "Database Management Systems",
+      "code": "CS3492",
+      "unit": "Unit 2",
+      "topic": "Relational Algebra",
+      "document": "CS3492_Unit_2_Demo_Notes.txt",
+      "page": 3,
+      "text": "Relational algebra is a procedural query language for relational databases. Fundamental operations include selection, projection, union, set difference, Cartesian product, and rename. Join operations combine related tuples from two relations and are central to relational query processing.",
+      "keywords": [
+        "Database Management Systems",
+        "Unit 2",
+        "Relational Algebra",
+        "CS3492"
+      ]
+    },
+    {
+      "id": "dbms-4",
+      "subject_id": "dbms",
+      "subject": "Database Management Systems",
+      "code": "CS3492",
+      "unit": "Unit 2",
+      "topic": "Normalization",
+      "document": "CS3492_Unit_2_Demo_Notes.txt",
+      "page": 4,
+      "text": "Normalization organizes relations to reduce redundancy and update anomalies. First Normal Form requires atomic values. Second Normal Form requires 1NF plus no partial dependency on part of a composite key. Third Normal Form requires 2NF plus no transitive dependency of non-key attributes on a key. BCNF strengthens the determinant condition.",
+      "keywords": [
+        "Database Management Systems",
+        "Unit 2",
+        "Normalization",
+        "CS3492"
+      ]
+    },
+    {
+      "id": "dbms-5",
+      "subject_id": "dbms",
+      "subject": "Database Management Systems",
+      "code": "CS3492",
+      "unit": "Unit 3",
+      "topic": "Transactions and ACID",
+      "document": "CS3492_Unit_3_Demo_Notes.txt",
+      "page": 5,
+      "text": "A transaction is a logical unit of database work. ACID stands for atomicity, consistency, isolation, and durability. Atomicity means all-or-nothing execution, consistency preserves constraints, isolation controls interaction among concurrent transactions, and durability preserves committed results.",
+      "keywords": [
+        "Database Management Systems",
+        "Unit 3",
+        "Transactions and ACID",
+        "CS3492"
+      ]
+    },
+    {
+      "id": "dbms-6",
+      "subject_id": "dbms",
+      "subject": "Database Management Systems",
+      "code": "CS3492",
+      "unit": "Unit 3",
+      "topic": "Two Phase Locking",
+      "document": "CS3492_Unit_3_Demo_Notes.txt",
+      "page": 6,
+      "text": "Two-Phase Locking uses a growing phase in which locks may be acquired and a shrinking phase in which locks are released. Strict 2PL keeps exclusive locks until commit or rollback, helping prevent cascading rollback and producing conflict-serializable schedules.",
+      "keywords": [
+        "Database Management Systems",
+        "Unit 3",
+        "Two Phase Locking",
+        "CS3492"
+      ]
+    },
+    {
+      "id": "dbms-7",
+      "subject_id": "dbms",
+      "subject": "Database Management Systems",
+      "code": "CS3492",
+      "unit": "Unit 4",
+      "topic": "Indexing",
+      "document": "CS3492_Unit_4_Demo_Notes.txt",
+      "page": 7,
+      "text": "An index is an auxiliary data structure that accelerates data retrieval at the cost of extra storage and update overhead. B+ trees support ordered access and range queries, while hash indexes are useful for equality lookups. Index choice depends on query patterns.",
+      "keywords": [
+        "Database Management Systems",
+        "Unit 4",
+        "Indexing",
+        "CS3492"
+      ]
+    },
+    {
+      "id": "dbms-8",
+      "subject_id": "dbms",
+      "subject": "Database Management Systems",
+      "code": "CS3492",
+      "unit": "Unit 5",
+      "topic": "NoSQL Databases",
+      "document": "CS3492_Unit_5_Demo_Notes.txt",
+      "page": 8,
+      "text": "NoSQL systems are designed for flexible schemas and distributed workloads. Common models include key-value, document, column-family, and graph databases. NoSQL systems often trade some traditional relational guarantees for scalability, availability, or flexible data representation.",
+      "keywords": [
+        "Database Management Systems",
+        "Unit 5",
+        "NoSQL Databases",
+        "CS3492"
+      ]
+    },
+    {
+      "id": "daa-1",
+      "subject_id": "daa",
+      "subject": "Design and Analysis of Algorithms",
+      "code": "CS3401",
+      "unit": "Unit 1",
+      "topic": "Algorithm Complexity",
+      "document": "CS3401_Unit_1_Demo_Notes.txt",
+      "page": 1,
+      "text": "Algorithm analysis studies time and space requirements as a function of input size. Big-O describes an asymptotic upper bound, Big-Omega a lower bound, and Big-Theta a tight asymptotic bound. Best, average, and worst-case analysis describe behavior under different inputs.",
+      "keywords": [
+        "Design and Analysis of Algorithms",
+        "Unit 1",
+        "Algorithm Complexity",
+        "CS3401"
+      ]
+    },
+    {
+      "id": "daa-2",
+      "subject_id": "daa",
+      "subject": "Design and Analysis of Algorithms",
+      "code": "CS3401",
+      "unit": "Unit 1",
+      "topic": "Divide and Conquer",
+      "document": "CS3401_Unit_1_Demo_Notes.txt",
+      "page": 2,
+      "text": "Divide-and-conquer algorithms divide a problem into smaller subproblems, solve them recursively, and combine their results. Merge sort is a classic example. Recurrence relations are used to analyze time complexity, often with the Master Theorem for forms such as T(n)=aT(n/b)+f(n).",
+      "keywords": [
+        "Design and Analysis of Algorithms",
+        "Unit 1",
+        "Divide and Conquer",
+        "CS3401"
+      ]
+    },
+    {
+      "id": "daa-3",
+      "subject_id": "daa",
+      "subject": "Design and Analysis of Algorithms",
+      "code": "CS3401",
+      "unit": "Unit 2",
+      "topic": "Merge Sort",
+      "document": "CS3401_Unit_2_Demo_Notes.txt",
+      "page": 3,
+      "text": "Merge sort divides the array into halves until subarrays of size one remain, then merges sorted halves. Its time complexity is O(n log n) in best, average, and worst cases. Standard merge sort uses O(n) auxiliary space and is stable when implemented carefully.",
+      "keywords": [
+        "Design and Analysis of Algorithms",
+        "Unit 2",
+        "Merge Sort",
+        "CS3401"
+      ]
+    },
+    {
+      "id": "daa-4",
+      "subject_id": "daa",
+      "subject": "Design and Analysis of Algorithms",
+      "code": "CS3401",
+      "unit": "Unit 2",
+      "topic": "Quick Sort",
+      "document": "CS3401_Unit_2_Demo_Notes.txt",
+      "page": 4,
+      "text": "Quick sort selects a pivot and partitions the array into elements smaller and larger than the pivot, then recursively sorts both partitions. Average time is O(n log n), while a poor pivot strategy can lead to O(n^2) worst-case time. Randomized or balanced pivot selection reduces the chance of worst-case behavior.",
+      "keywords": [
+        "Design and Analysis of Algorithms",
+        "Unit 2",
+        "Quick Sort",
+        "CS3401"
+      ]
+    },
+    {
+      "id": "daa-5",
+      "subject_id": "daa",
+      "subject": "Design and Analysis of Algorithms",
+      "code": "CS3401",
+      "unit": "Unit 3",
+      "topic": "Greedy Method",
+      "document": "CS3401_Unit_3_Demo_Notes.txt",
+      "page": 5,
+      "text": "A greedy algorithm makes the locally best feasible choice at each step. It works when a problem has the greedy-choice property and optimal substructure. Examples include fractional knapsack, activity selection, and minimum spanning tree algorithms such as Prim and Kruskal.",
+      "keywords": [
+        "Design and Analysis of Algorithms",
+        "Unit 3",
+        "Greedy Method",
+        "CS3401"
+      ]
+    },
+    {
+      "id": "daa-6",
+      "subject_id": "daa",
+      "subject": "Design and Analysis of Algorithms",
+      "code": "CS3401",
+      "unit": "Unit 3",
+      "topic": "Dynamic Programming",
+      "document": "CS3401_Unit_3_Demo_Notes.txt",
+      "page": 6,
+      "text": "Dynamic programming solves problems with overlapping subproblems and optimal substructure by storing results of smaller states. Top-down memoization uses recursion plus caching, while bottom-up tabulation fills a table iteratively. The 0/1 knapsack and matrix-chain multiplication are common examples.",
+      "keywords": [
+        "Design and Analysis of Algorithms",
+        "Unit 3",
+        "Dynamic Programming",
+        "CS3401"
+      ]
+    },
+    {
+      "id": "daa-7",
+      "subject_id": "daa",
+      "subject": "Design and Analysis of Algorithms",
+      "code": "CS3401",
+      "unit": "Unit 4",
+      "topic": "Minimum Spanning Tree",
+      "document": "CS3401_Unit_4_Demo_Notes.txt",
+      "page": 7,
+      "text": "A minimum spanning tree connects all vertices of a connected weighted undirected graph using V-1 edges with minimum total weight. Kruskal sorts edges and adds the smallest edge that does not create a cycle, often using disjoint-set union. Prim grows a tree from a starting vertex using the cheapest connecting edge.",
+      "keywords": [
+        "Design and Analysis of Algorithms",
+        "Unit 4",
+        "Minimum Spanning Tree",
+        "CS3401"
+      ]
+    },
+    {
+      "id": "daa-8",
+      "subject_id": "daa",
+      "subject": "Design and Analysis of Algorithms",
+      "code": "CS3401",
+      "unit": "Unit 5",
+      "topic": "Dijkstra Algorithm",
+      "document": "CS3401_Unit_5_Demo_Notes.txt",
+      "page": 8,
+      "text": "Dijkstra finds shortest paths from a source to all vertices in a graph with non-negative edge weights. It repeatedly selects the unvisited vertex with minimum tentative distance and relaxes its outgoing edges. With a binary heap, a common implementation runs in O((V+E)logV).",
+      "keywords": [
+        "Design and Analysis of Algorithms",
+        "Unit 5",
+        "Dijkstra Algorithm",
+        "CS3401"
+      ]
+    },
+    {
+      "id": "os-1",
+      "subject_id": "os",
+      "subject": "Operating Systems",
+      "code": "CS3451",
+      "unit": "Unit 1",
+      "topic": "Operating System Functions",
+      "document": "CS3451_Unit_1_Demo_Notes.txt",
+      "page": 1,
+      "text": "An operating system manages hardware resources and provides services to applications. Major responsibilities include process management, memory management, file management, I/O management, protection, and resource allocation. It provides abstractions such as processes, virtual memory, files, and system calls.",
+      "keywords": [
+        "Operating Systems",
+        "Unit 1",
+        "Operating System Functions",
+        "CS3451"
+      ]
+    },
+    {
+      "id": "os-2",
+      "subject_id": "os",
+      "subject": "Operating Systems",
+      "code": "CS3451",
+      "unit": "Unit 1",
+      "topic": "Process States",
+      "document": "CS3451_Unit_1_Demo_Notes.txt",
+      "page": 2,
+      "text": "A process commonly moves among new, ready, running, waiting or blocked, and terminated states. The ready state contains processes waiting for CPU allocation. A running process may move to waiting when it requests I/O and returns to ready after the event completes.",
+      "keywords": [
+        "Operating Systems",
+        "Unit 1",
+        "Process States",
+        "CS3451"
+      ]
+    },
+    {
+      "id": "os-3",
+      "subject_id": "os",
+      "subject": "Operating Systems",
+      "code": "CS3451",
+      "unit": "Unit 2",
+      "topic": "CPU Scheduling",
+      "document": "CS3451_Unit_2_Demo_Notes.txt",
+      "page": 3,
+      "text": "CPU scheduling selects a process from the ready queue. FCFS is simple but can suffer from the convoy effect. SJF minimizes average waiting time when burst lengths are known or estimated. Round Robin assigns a time quantum and is suitable for interactive systems. Priority scheduling selects according to priority and may require aging to reduce starvation.",
+      "keywords": [
+        "Operating Systems",
+        "Unit 2",
+        "CPU Scheduling",
+        "CS3451"
+      ]
+    },
+    {
+      "id": "os-4",
+      "subject_id": "os",
+      "subject": "Operating Systems",
+      "code": "CS3451",
+      "unit": "Unit 2",
+      "topic": "Context Switching",
+      "document": "CS3451_Unit_2_Demo_Notes.txt",
+      "page": 4,
+      "text": "A context switch saves the state of the current process and restores the state of another process so the CPU can switch execution. It enables multitasking but adds overhead because no user-level progress is made during the switch.",
+      "keywords": [
+        "Operating Systems",
+        "Unit 2",
+        "Context Switching",
+        "CS3451"
+      ]
+    },
+    {
+      "id": "os-5",
+      "subject_id": "os",
+      "subject": "Operating Systems",
+      "code": "CS3451",
+      "unit": "Unit 3",
+      "topic": "Deadlock",
+      "document": "CS3451_Unit_3_Demo_Notes.txt",
+      "page": 5,
+      "text": "A deadlock occurs when a set of processes waits indefinitely for resources held by each other. The four Coffman conditions are mutual exclusion, hold and wait, no preemption, and circular wait. Deadlock handling can use prevention, avoidance, detection and recovery, or carefully designed resource policies.",
+      "keywords": [
+        "Operating Systems",
+        "Unit 3",
+        "Deadlock",
+        "CS3451"
+      ]
+    },
+    {
+      "id": "os-6",
+      "subject_id": "os",
+      "subject": "Operating Systems",
+      "code": "CS3451",
+      "unit": "Unit 3",
+      "topic": "Bankers Algorithm",
+      "document": "CS3451_Unit_3_Demo_Notes.txt",
+      "page": 6,
+      "text": "Banker’s algorithm is a deadlock avoidance method that grants resource requests only if the resulting state remains safe. It uses the available vector, maximum demand, allocation, and remaining need. A safe sequence exists when all processes can finish in some order with the currently available resources plus resources released by completed processes.",
+      "keywords": [
+        "Operating Systems",
+        "Unit 3",
+        "Bankers Algorithm",
+        "CS3451"
+      ]
+    },
+    {
+      "id": "os-7",
+      "subject_id": "os",
+      "subject": "Operating Systems",
+      "code": "CS3451",
+      "unit": "Unit 4",
+      "topic": "Paging",
+      "document": "CS3451_Unit_4_Demo_Notes.txt",
+      "page": 7,
+      "text": "Paging divides logical memory into fixed-size pages and physical memory into frames. A page table maps page numbers to frame numbers. Paging avoids external fragmentation and supports virtual memory, but address translation may require additional memory accesses unless mechanisms such as a TLB are used.",
+      "keywords": [
+        "Operating Systems",
+        "Unit 4",
+        "Paging",
+        "CS3451"
+      ]
+    },
+    {
+      "id": "os-8",
+      "subject_id": "os",
+      "subject": "Operating Systems",
+      "code": "CS3451",
+      "unit": "Unit 5",
+      "topic": "Page Replacement",
+      "document": "CS3451_Unit_5_Demo_Notes.txt",
+      "page": 8,
+      "text": "When a required page is absent and memory is full, a page replacement algorithm selects a victim page. FIFO replaces the oldest page, LRU replaces the page least recently used, and Optimal replaces the page whose next use is farthest in the future. Optimal provides the theoretical minimum page-fault count but requires future knowledge.",
+      "keywords": [
+        "Operating Systems",
+        "Unit 5",
+        "Page Replacement",
+        "CS3451"
+      ]
+    }
+  ]
+}
